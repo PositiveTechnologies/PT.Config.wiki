@@ -1,5 +1,7 @@
 PT.Config can be used in CLI (Command Line Interface) mode. Basic usage:
+
 `main.py [options] <"my config file">`
+
 The following options can be specified:
 ### -r, --report <filename>
 If specified, the result will be stored as xml in <filename>.
@@ -7,18 +9,20 @@ If specified, the result will be stored as xml in <filename>.
 Show program version
 ### -P, --pipe <pipe_name>
 If specified, send the result to named pipe <pipe_name> in JSON. Object format:
-`{`
-    `"SourceFile": "D:\\php.ini",`
-    `"Function": "allow_url_fopen",`
-    `"Exploit": "",`
-    `"ExistingValue": "1",`
-    `"RecommendedValue": "0",`
-    `"NumberLine": 13,`
-    `"Place": "'7e00f59e-0'",`
-    `"RawLine": "allow_url_fopen = 1",`
-    `"Type": "php.ini allow_url_fopen"`
 
-`}`
+```
+{
+    "SourceFile": "D:\\php.ini",
+    "Function": "allow_url_fopen",
+    "Exploit": "",
+    "ExistingValue": "1",
+    "RecommendedValue": "0",
+    "NumberLine": 13,
+    "Place": "'7e00f59e-0'",
+    "RawLine": "allow_url_fopen = 1",
+    "Type": "php.ini allow_url_fopen"
+}
+```
 * **SourceFile** - name of file, where weakness has been detected;
 * **Function** - name of an option/ditective/attribute;
 * **Exploit** - reserved field;
