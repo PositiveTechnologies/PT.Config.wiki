@@ -1,5 +1,7 @@
 # PT.Config (PT Configuration Checking Utility)
 ## Documentation
+* [CLI](https://github.com/PositiveTechnologies/PT.Config/wiki/CLI);
+* [User rules](https://github.com/PositiveTechnologies/PT.Config/wiki/User-rules).
 ## Dependencies
 * [Python 3.5.2](https://www.python.org/downloads/release/python-352/);
 * [PyInstaller](https://github.com/pyinstaller/pyinstaller) is used for building python sources into a single package;
