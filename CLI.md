@@ -36,9 +36,9 @@ If specified, send the result to named pipe <pipe_name> in JSON. Object format:
 If specified, additional rules of configuration checking will be taken from <filename> and used in analysis.
 ### --preprocessing
 run PT.Config in preprocessing mode
-### --logs-dir <dirname>
+### --logs-dir <filename>
 If specified, set path to directory, where logs will be saved. Default: `%LOCALAPPDATA%\PT.Config\logs`
-### --temp-dir <dirname>
+### --temp-dir <filename>
 Reserved parameter
 ### --result-protocol
 Reserved parameter
