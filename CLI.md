@@ -3,8 +3,8 @@ PT.Config can be used in CLI (Command Line Interface) mode. Basic usage:
 `main.py [options] <"my config file">`
 
 The following options can be specified:
-### -r, --report <fname>
-If specified, the result will be stored as xml in <fname>.
+### -r, --report <file_name>
+If specified, the result will be stored as xml in <file_name>.
 ### -v, --version
 Show program version
 ### -P, --pipe <pipe_name>
