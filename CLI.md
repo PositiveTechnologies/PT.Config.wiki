@@ -32,13 +32,13 @@ If specified, send the result to named pipe <pipe_name> in JSON. Object format:
 * **Place** - unique identifier of detected weakness;
 * **RawLine** - text segment, located in **NumberLine**;
 * **Type** - type of detected weakness;
-### --user-rules <filename>
-If specified, additional rules of configuration checking will be taken from <filename> and used in analysis.
+### --user-rules <file_name>
+If specified, additional rules of configuration checking will be taken from <file_name> and used in analysis.
 ### --preprocessing
 run PT.Config in preprocessing mode
-### --logs-dir <filename>
+### --logs-dir <file_name>
 If specified, set path to directory, where logs will be saved. Default: `%LOCALAPPDATA%\PT.Config\logs`
-### --temp-dir <filename>
+### --temp-dir <file_name>
 Reserved parameter
 ### --result-protocol
 Reserved parameter
