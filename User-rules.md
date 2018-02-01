@@ -35,9 +35,9 @@ Data in a file must be structured as JSON (an object or list of objects). Each J
     * "in" checks if values described in a rule are present in the current value.
     * "<=" checks if a binary operator is executed:
 
-    `<current_value> <= <(not)recommended value>;`
+      `<current_value> <= <(not)recommended value>;`
 
-   * "regexp" checks if the current value matches a regular expression described in the **regexp ** parameter.
+   * "regexp" checks if the current value matches a regular expression described in the **regexp** parameter.
 * **regexp**: if comparison_type equals to 'regexp', the parameter contains a regular expression (or a list of regular expressions), used for comparison, otherwise it is ignored. Optional parameter.
 * **comparison_method**: a method for comparison of the default value with the list of values specified in the rule ("any" by default), optional parameter. Allowed values: 
     * "all" stands for all values specified in the rule;
