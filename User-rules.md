@@ -1,5 +1,5 @@
 Users can create and use their own rules for analysis of configuration files. To create a rule, do the following: 
-1. Describe necessary rules following the [requirements](https://github.com/PositiveTechnologies/PT.Config/wiki/User-rules#File%format).
+1. Describe necessary rules following the [requirements](https://github.com/PositiveTechnologies/PT.Config/wiki/User-rules#file-format).
 2. Save the rules to a file.
 3. Start PT.Config with the following arguments:
 
